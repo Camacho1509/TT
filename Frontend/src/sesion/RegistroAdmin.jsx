@@ -2,7 +2,7 @@ import { USUARIOS } from "../enums/tipoUsuarios";
 import useFormData from "../hooks/useFormData";
 import { useRegistrarAdmin } from "../api/admin.api";
 import "./Recuperar.css";
-function RegistrarAdmin() {
+function  RegistrarAdmin() {
   const { formData, handleChange } = useFormData(USUARIOS.DOCENTE);
   const { handleSubmit } = useRegistrarAdmin({ formData });
   return (

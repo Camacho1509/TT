@@ -10,6 +10,8 @@ import gruposRoutes from "./routes/grupo.route.js";
 import sesionRoutes from "./routes/sesion.routes.js";
 import authRoutes from "./routes/auth.routes.js";
 import adminRoutes from "./routes/admin.routes.js";
+import {manejadorErrores} from "./middleware/error.middleware.js"
+
 
 const app = express();
 
@@ -24,5 +26,7 @@ app.use(gruposRoutes);
 app.use(sesionRoutes);
 app.use(authRoutes);
 app.use(adminRoutes);
+
+app.use(manejadorErrores)
 
 app.listen(process.env.PORT);
